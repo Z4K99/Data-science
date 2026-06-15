@@ -1,0 +1,579 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: white;
+}
+.nav-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 150px;
+    margin-bottom: 20px;
+}
+.navs{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.nav-container ul{
+    display: flex;
+    list-style: none;
+}
+.nav-container ul li{
+    margin-right: 30px;
+}
+.nav-container ul li a{
+    text-decoration: none;
+    color: black;
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+}
+.left-container-nav{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.left-container-nav h3{
+    color: rgb(0, 0, 0);
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: bolder;
+}
+.logo{
+    width: 50px;
+    height: 50px;
+}
+.logo > img{
+    width: 100%;
+    height: 100%;
+}
+.contact-btn{
+    background-color: black;
+    border-radius: 50px;
+    color: white;
+    height: 35px;
+    width: 90px;
+    border: none;
+    margin-left: 200px;
+    cursor: pointer;
+    transition: all 0.5s ease;
+}
+.contact-btn:hover{
+    color: black;
+    background-color: antiquewhite;
+}
+main{
+    text-align: center;
+    position: relative;
+    background-image: url(images/new.jpeg);
+    height: 800px;
+    background-repeat: no-repeat;
+    background-size: cover; /* or contain */
+    background-position: center;
+}
+.main-container h1{
+    margin-top: 50px;
+    font-size: 50px;
+}
+.main-container p{
+    margin-top: 5px;
+    color: grey;
+}
+.btn{
+    border: none;
+    height: 38px;
+    width: 110px;
+    border-radius: 50px;
+    margin-top: 20px;
+}
+.btn1{
+    margin-right: 10px;
+    background-color: rgb(79, 9, 221);
+    color: white;
+    transition: all 0.5s ease;
+}
+.btn1:hover{
+    background-color: white;
+    color: black;
+    border: 1px solid black ;
+}
+.btn2{
+    margin-left: 10px;
+    border: 1px solid black;
+    background-color: white;
+    font-weight: bold;
+    transition: all 0.5s ease;
+}
+.btn2:hover{
+    background-color: rgb(79, 9, 221);
+    color: white;
+}
+.ui-container img{
+    position: absolute;
+    width: 750px;
+    height: 500px;
+    bottom: 0;
+    right: 320px;
+    box-shadow: 0 4px 10px grey;
+    border-radius: 15px;
+}
+.icons{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 30px;
+    height: 100px;
+    position: relative;
+}
+.left-text p{
+    color: grey;
+    font-size: 12px;
+    margin-left: 50px;
+}
+.border{
+    position: absolute;
+    border: 1px grey solid;
+    width: 60px;
+    transform: rotate(90deg);
+    left: 480px;
+    top: 50px;
+}
+.right-icons{
+    margin-left: 180px;
+}
+.fa-brands {
+    color: grey;
+    border: 1px solid grey;
+    border-radius: 300px;
+    width: 150px;
+    height: 60px;
+    text-align: center;
+    padding: 5px;
+    font-size: 40px;
+}
+.right-icons a {
+    text-decoration: none;
+    transition: all 0.5s ease;
+}
+
+.fa-brands:hover {
+    color: #fff;
+    transition: all 0.5s ease;
+}
+
+.fa-facebook:hover {
+    background-color: #1877F2;
+}
+
+.fa-instagram:hover {
+    background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888);
+}
+
+.fa-tiktok:hover {
+    background-color: #000000;
+}
+
+.fa-x:hover {
+    background-color: #000000;
+}
+.middle-text{
+    text-align: center;
+    margin-top: 50px;
+}
+.middle-text h1{
+    font-size: 50px;
+}
+.middle-text p{
+    color: grey;
+    font-size: 12px;
+}
+
+/* ui design */
+
+.ui-design{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+    column-gap: 20px;
+}
+.left-ui{
+    width: 50%;
+}
+.top-left-ui{
+    display: flex;
+    column-gap: 20px;
+    padding: 10px;
+}
+.img img{
+    width: 250px;
+    height: 200px;
+    border-radius: 10px;
+}
+.image-ui img{
+    width: 300px;
+    height: 470px;
+    border-radius: 20px;
+    margin-top: 20px;   
+}
+.bottom-ui{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #a8b6e8 0%, #d4daf5 50%, #ffffff 100%);
+    border-radius: 20px;
+    margin-top: 20px;
+    padding: 20px;
+}
+.toptt{
+    background: linear-gradient(135deg, #a8b6e8 0%, #d4daf5 50%, #ffffff 100%);
+    text-align: center;
+    padding: 25px;
+    border-radius: 20px;
+}
+.toptt .img img{
+    margin-top: 20px;
+}
+.right-ui{
+    background: linear-gradient(135deg, #a8b6e8 0%, #d4daf5 50%, #ffffff 100%);
+    border-radius: 20px;
+    padding: 10px;
+    text-align: center;
+}
+.ui-design h3{
+    margin-bottom: 15px;
+}
+.ui-design p{
+    color: grey;
+}
+.bottom-ui p{
+    margin-right: 80px;
+}
+.text-left-top{
+    text-align: left;
+}
+.bottom-ui img{
+    margin-right: 30px;
+    width: 270px;
+
+}
+.text-right-top{
+    text-align: left;
+}
+.image-top img{
+    /* margin-right: 80px; */
+    width: 270px;
+    margin-right: 20px;
+}
+.right-ui h3,
+.right-ui p{
+    text-align: left;
+}
+.toptt,
+.bottom-ui,
+.right-ui{
+    transition: all 0.4s ease;
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+}
+
+.toptt img,
+.bottom-ui img,
+.right-ui img{
+    transition: transform 0.5s ease;
+}
+.toptt:hover,
+.bottom-ui:hover,
+.right-ui:hover{
+    transform: translateY(-12px);
+    box-shadow: 0 20px 50px rgba(67, 96, 204, 0.18);
+}
+.toptt:hover img,
+.bottom-ui:hover img,
+.right-ui:hover img{
+    transform: scale(1.08);
+}
+.toptt::before,
+.bottom-ui::before,
+.right-ui::before{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 80%;
+    height: 100%;
+    background: linear-gradient(
+        90deg,
+        transparent,
+        rgba(255,255,255,0.5),
+        transparent
+    );
+    transition: 0.8s;
+}
+
+.toptt:hover::before,
+.bottom-ui:hover::before,
+.right-ui:hover::before{
+    left: 120%;
+}.ui-design h3{
+    transition: all 0.3s ease;
+}
+
+.toptt:hover h3,
+.bottom-ui:hover h3,
+.right-ui:hover h3{
+    color: #4360cc;
+    transform: translateX(5px);
+}
+@keyframes floating{
+    0%{
+        transform: translateY(0);
+    }
+    50%{
+        transform: translateY(-8px);
+    }
+    100%{
+        transform: translateY(0);
+    }
+}
+
+.right-ui{
+    animation: floating 5s ease-in-out infinite;
+}
+.toptt:hover,
+.bottom-ui:hover,
+.right-ui:hover{
+    border: 1px solid rgba(67,96,204,.2);
+    box-shadow:
+        0 20px 50px rgba(67,96,204,.18),
+        0 0 25px rgba(67,96,204,.15);
+}
+/* Why Teams Choos  */
+
+.teams{
+    text-align: center;
+    margin-top: 70px;
+}
+.teams h1{
+    margin-bottom: 10px;
+}
+.teams p{
+    color: grey;
+    font-size: 12px;
+}
+.teams-ui{
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    column-gap: 20px;
+}
+.teams-box1{
+    flex-basis: 15%;
+    background: linear-gradient(225deg, #ffffff 0%, #b8d6ff 1%, #ffffff 60%);
+    padding: 10px;
+    height: 200px;
+    box-shadow: 0  0  7px  rgb(218, 218, 218);
+    border-radius: 10px;
+    position: relative;
+}
+.teams-box1 h1{
+    margin-left: 10px;
+}
+.teams-box1 p{
+    position: absolute;
+    bottom: 8px;
+    color: grey;
+}
+.fa-circle-dot{
+    position: absolute;
+    right: 30px;
+    top: 20px;
+    color: #4360cc;
+    font-size: 12px;
+}
+.teams-box2{
+    flex-basis: 15%;
+    position: relative;
+    background: rgb(241, 241, 241);
+    box-shadow: 0  0  7px  rgb(253, 253, 253);
+    height: 140px;
+    margin-top: 60px;
+    padding: 20px;
+    border-radius: 10px;
+}
+.teams-box2 p{
+    position: absolute;
+    bottom: 8px;
+}
+.teams-box1,
+.teams-box2{
+    transition: all 0.35s ease;
+    cursor: pointer;
+}
+
+/* Hover Effect */
+.teams-box1:hover,
+.teams-box2:hover{
+    transform: translateY(-10px) scale(1.03);
+    box-shadow: 0 15px 35px rgba(67, 96, 204, 0.2);
+}
+
+/* Icon Animation */
+.teams-box1:hover .fa-circle-dot,
+.teams-box2:hover .fa-circle-dot{
+    transform: scale(1.4);
+    color: #5b7cff;
+}
+
+/* Number Animation */
+.teams-box1 h1,
+.teams-box2 h2,
+.fa-circle-dot{
+    transition: all 0.35s ease;
+}
+
+.teams-box1:hover h1,
+.teams-box2:hover h2{
+    color: #4360cc;
+}
+.teams-box1::before,
+.teams-box2::before{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 50%;
+    width: 0;
+    height: 3px;
+    background: linear-gradient(90deg,#4360cc,#6f8cff);
+    transition: all 0.35s ease;
+    transform: translateX(-50%);
+}
+
+.teams-box1:hover::before,
+.teams-box2:hover::before{
+    width: 100%;
+}
+.get{
+    margin-top: 100px;
+    text-align: center;
+}
+.get h1{
+    margin-bottom: 20px;
+}
+.get p{
+    color: rgb(198, 198, 198);
+    font-size: 15px;
+}
+
+.last-ui{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 30px;
+    column-gap: 15px;
+}
+.right-last img{
+    width: 450px;
+    height: 500px;
+    border-radius: 10px;
+}
+.left-last img{
+    width: 450px;
+    height: 300px;
+    border-radius: 10px;
+    margin-bottom: 5px;
+}
+.inside{
+    display: flex;
+    flex-flow: column;
+    row-gap: 10px;
+}
+.inside img{
+    height: 90px;
+    border-radius: 10px;
+}
+.right-last,
+.left-last img,
+.inside img{
+    transition: all 0.5s ease;
+    cursor: pointer;
+}
+
+/* Lift effect */
+.right-last:hover,
+.left-last img:hover,
+.inside img:hover{
+    transform: translateY(-10px);
+}
+
+/* Image zoom */
+.right-last,
+.left-last,
+.inside{
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.right-last img,
+.left-last img,
+.inside img{
+    transition: transform 0.6s ease;
+}
+
+.right-last:hover img,
+.left-last img:hover,
+.inside img:hover{
+    transform: scale(1.08);
+}
+@keyframes float {
+    0%{
+        transform: translateY(0);
+    }
+    50%{
+        transform: translateY(-12px);
+    }
+    100%{
+        transform: translateY(0);
+    }
+}
+
+.right-last{
+    animation: float 5s ease-in-out infinite;
+}
+
+.left-last{
+    animation: float 5s ease-in-out infinite 1.5s;
+}
+@keyframes fadeUp {
+    from{
+        opacity: 0;
+        transform: translateY(50px);
+    }
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.right-last{
+    animation: fadeUp 0.8s ease forwards;
+}
+
+.left-last{
+    animation: fadeUp 0.8s ease forwards 0.2s;
+    opacity: 0;
+}
+.final-text{
+    text-align: center;
+    margin-top: 40px;
+}
+.final-text p{
+    color: grey;
+    font-size: 15px;
+    margin-bottom: 30px;
+}
